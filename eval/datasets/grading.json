@@ -1,0 +1,17 @@
+[
+  {"question_id": "QZ-20000101-000000-Q01", "student_answer": "Overfitting is when the model memorises the training examples, noise and all, so it fails on new data. Underfitting is when the model is so simple that it even does badly on the data it was trained on.", "human_score": 1, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q01", "student_answer": "Overfitting is when a model is trained for too long and underfitting is when it is not trained enough.", "human_score": 0, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q02", "student_answer": "When it is much worse to miss something than to raise a false alarm. If you screen people for cancer, you do not want to tell a sick person they are fine.", "human_score": 1, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q02", "student_answer": "When you want the model to be right about the things it marks as positive, like a spam filter.", "human_score": 0, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q03", "student_answer": "With a small one you need loads of steps and it takes forever. With a big one you jump over the lowest point.", "human_score": 0.67, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q03", "student_answer": "If it is too high the loss bounces around or even explodes, if it is too low learning takes very long.", "human_score": 1, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q04", "student_answer": "Lasso throws out useless features because their weights become exactly 0. Ridge only makes the weights smaller, they almost never hit 0.", "human_score": 1, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q04", "student_answer": "L1 uses absolute values and L2 uses squares.", "human_score": 0, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q05", "student_answer": "In bagging the models are built separately from random samples and then averaged. In boosting each new model fixes the mistakes of the ones before it.", "human_score": 0.5, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q05", "student_answer": "Bagging lowers bias and boosting lowers variance.", "human_score": 0, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q06", "student_answer": "Without them, many layers would be the same as a single linear layer, so it could never solve something like XOR.", "human_score": 1, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q06", "student_answer": "They make the network train faster and keep the outputs between 0 and 1.", "human_score": 0, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q07", "student_answer": "Because the network was already trained on millions of pictures and knows edges and shapes, so you just train a new output layer.", "human_score": 1, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q08", "student_answer": "It stops the model from making things up by looking up the right documents when you ask and adding them to the question.", "human_score": 0.67, "scored_by": "claude"},
+  {"question_id": "QZ-20000101-000000-Q08", "student_answer": "LLMs do not know new or private information. RAG retrains the model on your documents so it knows them.", "human_score": 0.33, "scored_by": "claude"}
+]

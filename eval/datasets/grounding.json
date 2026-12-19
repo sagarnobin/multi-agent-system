@@ -1,0 +1,17 @@
+[
+  {"question": "What is the difference between classification and regression?", "expected_lectures": ["L01"]},
+  {"question": "Why can accuracy be misleading when classes are imbalanced?", "expected_lectures": ["L01"]},
+  {"question": "How does k-fold cross-validation work?", "expected_lectures": ["L01"]},
+  {"question": "What happens if the learning rate is too large or too small?", "expected_lectures": ["L02"]},
+  {"question": "Why does L1 regularisation set some weights to exactly zero?", "expected_lectures": ["L02"]},
+  {"question": "Why is logistic regression used for classification although it is called regression?", "expected_lectures": ["L02"]},
+  {"question": "How does a decision tree choose which question to ask first?", "expected_lectures": ["L03"]},
+  {"question": "How do I pick the number of clusters in k-means?", "expected_lectures": ["L03"]},
+  {"question": "What does PCA do with my features?", "expected_lectures": ["L03"]},
+  {"question": "Why can a single neuron not learn XOR?", "expected_lectures": ["L04"]},
+  {"question": "What causes vanishing gradients and what helps against them?", "expected_lectures": ["L04", "L05"]},
+  {"question": "How do I compute the output size of a convolutional layer?", "expected_lectures": ["L05"]},
+  {"question": "When should I fine-tune a pretrained network instead of only training a new last layer?", "expected_lectures": ["L05"]},
+  {"question": "What are queries, keys and values in self-attention?", "expected_lectures": ["L06"]},
+  {"question": "When is RAG a better choice than fine-tuning?", "expected_lectures": ["L06"]}
+]

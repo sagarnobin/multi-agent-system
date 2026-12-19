@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studypilot"
+version = "0.1.0"
+description = "A multi-agent course study coach built with Google ADK"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk~=2.17",
+    "litellm~=1.114",
+    "chromadb~=1.5",
+    "pypdf~=7.4",
+    "httpx~=0.29.0",
+    "python-dotenv~=1.2",
+    "pydantic~=2.14",
+]
+
+[project.optional-dependencies]
+dev = ["pytest~=9.2"]
+
+[tool.setuptools.packages.find]
+include = ["studypilot*"]
+
+[tool.setuptools.package-data]
+studypilot = ["prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

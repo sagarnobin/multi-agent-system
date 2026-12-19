@@ -1,0 +1,191 @@
+{
+  "quiz_id": "QZ-20000101-000000",
+  "created_at": "2000-01-01T00:00:00",
+  "status": "in_progress",
+  "topics": [
+    "Overfitting and underfitting",
+    "Evaluation metrics",
+    "Gradient descent",
+    "Regularisation",
+    "Random forests and boosting",
+    "Activation functions",
+    "Transfer learning",
+    "Retrieval-augmented generation"
+  ],
+  "questions": [
+    {
+      "topic": "Overfitting and underfitting",
+      "type": "short",
+      "basis": "course",
+      "question": "What is the difference between overfitting and underfitting?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "An overfitted model learns the training data too closely, including its noise, and does poorly on new data. An underfitted model is too simple and does poorly even on the training data.",
+      "key_points": [
+        "overfitting means learning the training data too closely, including noise",
+        "an overfitted model performs poorly on new data",
+        "an underfitted model is too simple and performs poorly even on training data"
+      ],
+      "source": {
+        "chunk_id": "L01_Foundations_of_ML.pdf:p4:c3",
+        "file": "L01_Foundations_of_ML.pdf",
+        "page": 4
+      },
+      "id": "QZ-20000101-000000-Q01",
+      "number": 1,
+      "response": null
+    },
+    {
+      "topic": "Evaluation metrics",
+      "type": "short",
+      "basis": "course",
+      "question": "When does recall matter more than precision? Explain with an example.",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "Recall matters more when missing a positive case is very costly, for example in cancer screening, where a false negative means an undetected disease.",
+      "key_points": [
+        "recall matters more when false negatives (missed cases) are costly",
+        "a fitting example, such as cancer screening"
+      ],
+      "source": {
+        "chunk_id": "L01_Foundations_of_ML.pdf:p6:c1",
+        "file": "L01_Foundations_of_ML.pdf",
+        "page": 6
+      },
+      "id": "QZ-20000101-000000-Q02",
+      "number": 2,
+      "response": null
+    },
+    {
+      "topic": "Gradient descent",
+      "type": "short",
+      "basis": "course",
+      "question": "How does the learning rate affect gradient descent?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "If it is too small, training is very slow. If it is too large, the steps overshoot the minimum and the loss can grow, so training diverges.",
+      "key_points": [
+        "too small makes training slow",
+        "too large overshoots the minimum",
+        "too large can make the loss grow or training diverge"
+      ],
+      "source": {
+        "chunk_id": "L02_Regression_and_Linear_Models.pdf:p4:c0",
+        "file": "L02_Regression_and_Linear_Models.pdf",
+        "page": 4
+      },
+      "id": "QZ-20000101-000000-Q03",
+      "number": 3,
+      "response": null
+    },
+    {
+      "topic": "Regularisation",
+      "type": "short",
+      "basis": "course",
+      "question": "How do L1 and L2 regularisation differ in their effect on the weights?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "L2 shrinks all weights smoothly towards zero but rarely to exactly zero. L1 can set weights to exactly zero, which selects features.",
+      "key_points": [
+        "L2 shrinks weights but rarely to exactly zero",
+        "L1 can set weights exactly to zero",
+        "L1 therefore performs feature selection"
+      ],
+      "source": {
+        "chunk_id": "L02_Regression_and_Linear_Models.pdf:p7:c0",
+        "file": "L02_Regression_and_Linear_Models.pdf",
+        "page": 7
+      },
+      "id": "QZ-20000101-000000-Q04",
+      "number": 4,
+      "response": null
+    },
+    {
+      "topic": "Random forests and boosting",
+      "type": "short",
+      "basis": "course",
+      "question": "What is the main difference between bagging and boosting?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "Bagging trains models independently on bootstrap samples and averages them to reduce variance. Boosting trains models one after another, each correcting earlier errors, to reduce bias.",
+      "key_points": [
+        "bagging trains models independently on resampled data",
+        "boosting trains models sequentially, each correcting earlier errors",
+        "bagging mainly reduces variance",
+        "boosting mainly reduces bias"
+      ],
+      "source": {
+        "chunk_id": "L03_Supervised_Learning_II_and_Unsupervised_Learning.pdf:p4:c0",
+        "file": "L03_Supervised_Learning_II_and_Unsupervised_Learning.pdf",
+        "page": 4
+      },
+      "id": "QZ-20000101-000000-Q05",
+      "number": 5,
+      "response": null
+    },
+    {
+      "topic": "Activation functions",
+      "type": "short",
+      "basis": "course",
+      "question": "Why does a neural network need non-linear activation functions?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "A stack of linear layers is still one linear function, so depth would add nothing. Non-linear activations allow curved boundaries, such as the one XOR needs.",
+      "key_points": [
+        "stacked linear layers collapse into one linear function",
+        "non-linear activations let the network represent curved or complex boundaries"
+      ],
+      "source": {
+        "chunk_id": "L04_Neural_Network_Fundamentals.pdf:p2:c1",
+        "file": "L04_Neural_Network_Fundamentals.pdf",
+        "page": 2
+      },
+      "id": "QZ-20000101-000000-Q06",
+      "number": 6,
+      "response": null
+    },
+    {
+      "topic": "Transfer learning",
+      "type": "short",
+      "basis": "course",
+      "question": "Why does transfer learning work well when you have only a few labelled images?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "The early and middle layers of a pretrained network have already learned general features such as edges and textures, so only the last layer needs to be trained on the new data.",
+      "key_points": [
+        "pretrained layers already contain general features such as edges and textures",
+        "only a small part, such as the final layer, has to be trained on the new data"
+      ],
+      "source": {
+        "chunk_id": "L05_Deep_Learning_Architectures.pdf:p3:c3",
+        "file": "L05_Deep_Learning_Architectures.pdf",
+        "page": 3
+      },
+      "id": "QZ-20000101-000000-Q07",
+      "number": 7,
+      "response": null
+    },
+    {
+      "topic": "Retrieval-augmented generation",
+      "type": "short",
+      "basis": "course",
+      "question": "What problem of language models does RAG solve, and how?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "A model only knows its training data, which ends at a cut-off date and excludes private documents. RAG retrieves relevant text at question time and puts it in the prompt, so that the answer is grounded in sources.",
+      "key_points": [
+        "models lack recent or private knowledge",
+        "RAG retrieves relevant text at question time",
+        "the retrieved text is placed in the prompt to ground the answer"
+      ],
+      "source": {
+        "chunk_id": "L06_NLP_LLMs_and_Current_Directions.pdf:p5:c1",
+        "file": "L06_NLP_LLMs_and_Current_Directions.pdf",
+        "page": 5
+      },
+      "id": "QZ-20000101-000000-Q08",
+      "number": 8,
+      "response": null
+    }
+  ]
+}

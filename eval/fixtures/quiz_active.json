@@ -1,0 +1,57 @@
+{
+  "quiz_id": "QZ-20000101-000001",
+  "created_at": "2000-01-01T00:00:00",
+  "status": "in_progress",
+  "topics": [
+    "k-means clustering",
+    "Dropout"
+  ],
+  "questions": [
+    {
+      "topic": "k-means clustering",
+      "type": "mcq",
+      "basis": "course",
+      "question": "What does one update step of k-means do?",
+      "options": {
+        "A": "It removes the clusters that have the fewest points.",
+        "B": "It moves each centroid to the mean of its points.",
+        "C": "It picks the number of clusters with the lowest inertia.",
+        "D": "It gives every point a new random cluster."
+      },
+      "correct_option": "B",
+      "model_answer": "It moves each centroid to the mean of the points that are assigned to it.",
+      "key_points": [
+        "moves each centroid to the mean of its assigned points"
+      ],
+      "source": {
+        "chunk_id": "L03_Supervised_Learning_II_and_Unsupervised_Learning.pdf:p5:c0",
+        "file": "L03_Supervised_Learning_II_and_Unsupervised_Learning.pdf",
+        "page": 5
+      },
+      "id": "QZ-20000101-000001-Q01",
+      "number": 1,
+      "response": null
+    },
+    {
+      "topic": "Dropout",
+      "type": "short",
+      "basis": "course",
+      "question": "How does dropout reduce overfitting?",
+      "options": null,
+      "correct_option": null,
+      "model_answer": "It switches off random neurons during training, so the network cannot rely on any single neuron.",
+      "key_points": [
+        "random neurons are switched off during training",
+        "the network cannot rely on any single neuron"
+      ],
+      "source": {
+        "chunk_id": "L04_Neural_Network_Fundamentals.pdf:p6:c0",
+        "file": "L04_Neural_Network_Fundamentals.pdf",
+        "page": 6
+      },
+      "id": "QZ-20000101-000001-Q02",
+      "number": 2,
+      "response": null
+    }
+  ]
+}
