@@ -24,3 +24,11 @@ def test_data_dir_override_moves_every_path(monkeypatch, tmp_path):
 def test_repr_hides_the_key(monkeypatch):
     monkeypatch.setenv("LEHMUS_API_KEY", "top-secret")
     assert "top-secret" not in repr(load_settings())
+
+
+def test_wikipedia_contact_needs_no_setup(monkeypatch):
+    for value in ("", "  "):
+        monkeypatch.setenv("WIKIPEDIA_CONTACT", value)
+        assert load_settings().WIKIPEDIA_CONTACT.startswith("https://github.com/")
+    monkeypatch.setenv("WIKIPEDIA_CONTACT", "https://example.org/me")
+    assert load_settings().WIKIPEDIA_CONTACT == "https://example.org/me"

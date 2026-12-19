@@ -22,7 +22,7 @@ class Settings:
     AGENT_TEMPERATURE: float
     GRADER_TEMPERATURE: float
     LOG_LEVEL: str
-    WIKIPEDIA_CONTACT: str
+    WIKIPEDIA_CONTACT: str  # sent with every Wikipedia request, which its bot policy requires
     DATA_DIR: Path
 
     ROOT: Path = ROOT
@@ -87,7 +87,7 @@ def load_settings() -> Settings:
         AGENT_TEMPERATURE=float(env("AGENT_TEMPERATURE", "0.5")),
         GRADER_TEMPERATURE=float(env("GRADER_TEMPERATURE", "0")),
         LOG_LEVEL=env("LOG_LEVEL", "INFO").upper(),
-        WIKIPEDIA_CONTACT=env("WIKIPEDIA_CONTACT", "").strip(),
+        WIKIPEDIA_CONTACT=env("WIKIPEDIA_CONTACT", "").strip() or "https://github.com/sagarnobin",
         DATA_DIR=Path(env("STUDYPILOT_DATA_DIR") or ROOT / "data").resolve(),
     )
 

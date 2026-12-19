@@ -66,7 +66,7 @@ notepad .env
 
 Paste your key after `LEHMUS_API_KEY=`, without quotes or spaces, and save. Git ignores this file, so the key stays on your computer.
 
-Also fill in `WIKIPEDIA_CONTACT=` with an email address or project URL if you want Wikipedia lookups. It is sent to Wikipedia with every lookup, because Wikipedia refuses automated requests without contact details.
+The key is the only thing you have to fill in. Wikipedia lookups work without any setup: Wikipedia requires a contact with every request, and the default is the author's GitHub profile. If you run your own copy regularly, set `WIKIPEDIA_CONTACT` in `.env` to your own email address or URL.
 
 **4. Connect to the VPN and check the connection**
 
