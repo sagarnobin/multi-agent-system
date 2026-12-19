@@ -1,0 +1,724 @@
+{
+  "date": "2026-12-19T18:18:08",
+  "chat_model": "jwwqblcgkizlhxjjbkcp",
+  "embed_model": "sxnzyzvwqxurdogkfxoe",
+  "repeat": 3,
+  "datasets": {
+    "grading": {
+      "metrics": [
+        {
+          "cases_compared": 15,
+          "cases_skipped": 0,
+          "mean_absolute_difference": 0.022,
+          "within_0.25": 0.933,
+          "verdict_agreement": 0.933,
+          "errors": 0
+        },
+        {
+          "cases_compared": 15,
+          "cases_skipped": 0,
+          "mean_absolute_difference": 0.022,
+          "within_0.25": 0.933,
+          "verdict_agreement": 0.933,
+          "errors": 0
+        },
+        {
+          "cases_compared": 15,
+          "cases_skipped": 0,
+          "mean_absolute_difference": 0.0,
+          "within_0.25": 1.0,
+          "verdict_agreement": 1.0,
+          "errors": 0
+        }
+      ],
+      "runs": [
+        [
+          {
+            "question_id": "QZ-20000101-000000-Q01",
+            "student_answer": "Overfitting is when the model memorises the training examples, noise and all, so it fails on new data. Underfitting is when the model is so simple that it even does badly on the data it was trained on.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Excellent! You've correctly identified the characteristics of both overfitting and underfitting.",
+            "covered": [
+              "overfitting means learning the training data too closely, including noise",
+              "an overfitted model performs poorly on new data",
+              "an underfitted model is too simple and performs poorly even on training data"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q01",
+            "student_answer": "Overfitting is when a model is trained for too long and underfitting is when it is not trained enough.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "You mentioned training time, but remember that overfitting is about learning noise and performing poorly on new data, while underfitting is about the model being too simple to capture patterns.",
+            "covered": [],
+            "missed": [
+              "overfitting means learning the training data too closely, including noise",
+              "an overfitted model performs poorly on new data",
+              "an underfitted model is too simple and performs poorly even on training data"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q02",
+            "student_answer": "When it is much worse to miss something than to raise a false alarm. If you screen people for cancer, you do not want to tell a sick person they are fine.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Perfect answer! You correctly identified when recall is prioritized and provided a great example.",
+            "covered": [
+              "recall matters more when false negatives (missed cases) are costly",
+              "a fitting example, such as cancer screening"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q02",
+            "student_answer": "When you want the model to be right about the things it marks as positive, like a spam filter.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Actually, your description and example apply to precision. Recall is about ensuring you don't miss any positive cases, like in cancer screening.",
+            "covered": [],
+            "missed": [
+              "recall matters more when false negatives (missed cases) are costly",
+              "a fitting example, such as cancer screening"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q03",
+            "student_answer": "With a small one you need loads of steps and it takes forever. With a big one you jump over the lowest point.",
+            "human_score": 0.67,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great job! You correctly identified the issues with small and large learning rates, though you didn't mention that a rate that is too large can cause the training to diverge.",
+            "covered": [
+              "too small makes training slow",
+              "too large overshoots the minimum"
+            ],
+            "missed": [
+              "too large can make the loss grow or training diverge"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q03",
+            "student_answer": "If it is too high the loss bounces around or even explodes, if it is too low learning takes very long.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great job! You correctly identified the effects of very low and very high learning rates. Just remember that a rate that is too high specifically causes the algorithm to overshoot the minimum.",
+            "covered": [
+              "too small makes training slow",
+              "too large can make the loss grow or training diverge"
+            ],
+            "missed": [
+              "too large overshoots the minimum"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q04",
+            "student_answer": "Lasso throws out useless features because their weights become exactly 0. Ridge only makes the weights smaller, they almost never hit 0.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly explained how both regularisation methods affect weights and the resulting effect on feature selection.",
+            "covered": [
+              "L2 shrinks weights but rarely to exactly zero",
+              "L1 can set weights exactly to zero",
+              "L1 therefore performs feature selection"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q04",
+            "student_answer": "L1 uses absolute values and L2 uses squares.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "You described how the penalties are calculated, but the question asks about their effect on the weights. Try to explain how L1 and L2 differ in terms of shrinking weights and feature selection!",
+            "covered": [],
+            "missed": [
+              "L2 shrinks weights but rarely to exactly zero",
+              "L1 can set weights exactly to zero",
+              "L1 therefore performs feature selection"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q05",
+            "student_answer": "In bagging the models are built separately from random samples and then averaged. In boosting each new model fixes the mistakes of the ones before it.",
+            "human_score": 0.5,
+            "scored_by": "user",
+            "score": 0.5,
+            "verdict": "partial",
+            "feedback": "Great job explaining how the models are trained! To make your answer complete, mention that bagging aims to reduce variance while boosting focuses on reducing bias.",
+            "covered": [
+              "bagging trains models independently on resampled data",
+              "boosting trains models sequentially, each correcting earlier errors"
+            ],
+            "missed": [
+              "bagging mainly reduces variance",
+              "boosting mainly reduces bias"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q05",
+            "student_answer": "Bagging lowers bias and boosting lowers variance.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Actually, it is the other way around: bagging reduces variance and boosting reduces bias. Also, remember to mention how the models are trained (independently vs. sequentially).",
+            "covered": [],
+            "missed": [
+              "bagging trains models independently on resampled data",
+              "boosting trains models sequentially, each correcting earlier errors",
+              "bagging mainly reduces variance",
+              "boosting mainly reduces bias"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q06",
+            "student_answer": "Without them, many layers would be the same as a single linear layer, so it could never solve something like XOR.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly identified both the collapse of linear layers and the necessity for solving non-linear problems like XOR.",
+            "covered": [
+              "stacked linear layers collapse into one linear function",
+              "non-linear activations let the network represent curved or complex boundaries"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q06",
+            "student_answer": "They make the network train faster and keep the outputs between 0 and 1.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "You mentioned training speed and output ranges, but the key is that non-linear functions prevent depth from collapsing into a single linear operation and allow for complex boundaries.",
+            "covered": [],
+            "missed": [
+              "stacked linear layers collapse into one linear function",
+              "non-linear activations let the network represent curved or complex boundaries"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q07",
+            "student_answer": "Because the network was already trained on millions of pictures and knows edges and shapes, so you just train a new output layer.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly identified that the pretrained features are reused and only the output layer needs training.",
+            "covered": [
+              "pretrained layers already contain general features such as edges and textures",
+              "only a small part, such as the final layer, has to be trained on the new data"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q08",
+            "student_answer": "It stops the model from making things up by looking up the right documents when you ask and adding them to the question.",
+            "human_score": 0.67,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great explanation of how RAG works! You just missed mentioning that it specifically solves the problem of models lacking recent or private training data.",
+            "covered": [
+              "RAG retrieves relevant text at question time",
+              "the retrieved text is placed in the prompt to ground the answer"
+            ],
+            "missed": [
+              "models lack recent or private knowledge"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q08",
+            "student_answer": "LLMs do not know new or private information. RAG retrains the model on your documents so it knows them.",
+            "human_score": 0.33,
+            "scored_by": "user",
+            "score": 0.33,
+            "verdict": "partial",
+            "feedback": "You correctly identified the problem RAG solves. However, please note that RAG does not retrain the model, but instead retrieves specific information to use in the prompt.",
+            "covered": [
+              "models lack recent or private knowledge"
+            ],
+            "missed": [
+              "RAG retrieves relevant text at question time",
+              "the retrieved text is placed in the prompt to ground the answer"
+            ]
+          }
+        ],
+        [
+          {
+            "question_id": "QZ-20000101-000000-Q01",
+            "student_answer": "Overfitting is when the model memorises the training examples, noise and all, so it fails on new data. Underfitting is when the model is so simple that it even does badly on the data it was trained on.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You clearly explained both concepts and their impacts on model performance.",
+            "covered": [
+              "overfitting means learning the training data too closely, including noise",
+              "an overfitted model performs poorly on new data",
+              "an underfitted model is too simple and performs poorly even on training data"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q01",
+            "student_answer": "Overfitting is when a model is trained for too long and underfitting is when it is not trained enough.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "You mentioned training time, but please explain how overfitting relates to noise/new data and how underfitting relates to the model's simplicity and training performance.",
+            "covered": [],
+            "missed": [
+              "overfitting means learning the training data too closely, including noise",
+              "an overfitted model performs poorly on new data",
+              "an underfitted model is too simple and performs poorly even on training data"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q02",
+            "student_answer": "When it is much worse to miss something than to raise a false alarm. If you screen people for cancer, you do not want to tell a sick person they are fine.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great answer! You correctly identified why recall is prioritized and provided a perfect example.",
+            "covered": [
+              "recall matters more when false negatives (missed cases) are costly",
+              "a fitting example, such as cancer screening"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q02",
+            "student_answer": "When you want the model to be right about the things it marks as positive, like a spam filter.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Actually, the example you gave describes precision. Recall is more important when missing a positive case is very costly, like in medical screening.",
+            "covered": [],
+            "missed": [
+              "recall matters more when false negatives (missed cases) are costly",
+              "a fitting example, such as cancer screening"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q03",
+            "student_answer": "With a small one you need loads of steps and it takes forever. With a big one you jump over the lowest point.",
+            "human_score": 0.67,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great start! You correctly identified the effects of small and large learning rates, but you missed that an excessively large rate can lead to divergence or an increase in loss.",
+            "covered": [
+              "too small makes training slow",
+              "too large overshoots the minimum"
+            ],
+            "missed": [
+              "too large can make the loss grow or training diverge"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q03",
+            "student_answer": "If it is too high the loss bounces around or even explodes, if it is too low learning takes very long.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great job explaining the effects of learning rate being too high or too low! You just missed mentioning that a high learning rate causes the steps to overshoot the minimum.",
+            "covered": [
+              "too small makes training slow",
+              "too large can make the loss grow or training diverge"
+            ],
+            "missed": [
+              "too large overshoots the minimum"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q04",
+            "student_answer": "Lasso throws out useless features because their weights become exactly 0. Ridge only makes the weights smaller, they almost never hit 0.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Excellent! You correctly identified the behavior of both Lasso and Ridge and the resulting effect on feature selection.",
+            "covered": [
+              "L2 shrinks weights but rarely to exactly zero",
+              "L1 can set weights exactly to zero",
+              "L1 therefore performs feature selection"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q04",
+            "student_answer": "L1 uses absolute values and L2 uses squares.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "You described the penalties used, but the question asked for the effect on the weights. Try to explain how each method changes the weight values!",
+            "covered": [],
+            "missed": [
+              "L2 shrinks weights but rarely to exactly zero",
+              "L1 can set weights exactly to zero",
+              "L1 therefore performs feature selection"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q05",
+            "student_answer": "In bagging the models are built separately from random samples and then averaged. In boosting each new model fixes the mistakes of the ones before it.",
+            "human_score": 0.5,
+            "scored_by": "user",
+            "score": 0.5,
+            "verdict": "partial",
+            "feedback": "Great job explaining the process of how bagging and boosting work! To make your answer complete, mention that bagging is primarily used to reduce variance and boosting to reduce bias.",
+            "covered": [
+              "bagging trains models independently on resampled data",
+              "boosting trains models sequentially, each correcting earlier errors"
+            ],
+            "missed": [
+              "bagging mainly reduces variance",
+              "boosting mainly reduces bias"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q05",
+            "student_answer": "Bagging lowers bias and boosting lowers variance.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Actually, it's the other way around: bagging reduces variance and boosting reduces bias. Keep going!",
+            "covered": [],
+            "missed": [
+              "bagging trains models independently on resampled data",
+              "boosting trains models sequentially, each correcting earlier errors",
+              "bagging mainly reduces variance",
+              "boosting mainly reduces bias"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q06",
+            "student_answer": "Without them, many layers would be the same as a single linear layer, so it could never solve something like XOR.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly identified that linear layers collapse and that non-linearity is essential for solving problems like XOR.",
+            "covered": [
+              "stacked linear layers collapse into one linear function",
+              "non-linear activations let the network represent curved or complex boundaries"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q06",
+            "student_answer": "They make the network train faster and keep the outputs between 0 and 1.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Not quite. Remember that without non-linearity, multiple layers behave like a single linear layer, and the network wouldn't be able to model complex, curved boundaries.",
+            "covered": [],
+            "missed": [
+              "stacked linear layers collapse into one linear function",
+              "non-linear activations let the network represent curved or complex boundaries"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q07",
+            "student_answer": "Because the network was already trained on millions of pictures and knows edges and shapes, so you just train a new output layer.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly identified both the role of pretrained features and the efficiency of training only the output layer.",
+            "covered": [
+              "pretrained layers already contain general features such as edges and textures",
+              "only a small part, such as the final layer, has to be trained on the new data"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q08",
+            "student_answer": "It stops the model from making things up by looking up the right documents when you ask and adding them to the question.",
+            "human_score": 0.67,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great explanation of how RAG works! You just missed mentioning the specific problem it solves, such as the model's lack of recent or private training data.",
+            "covered": [
+              "RAG retrieves relevant text at question time",
+              "the retrieved text is placed in the prompt to ground the answer"
+            ],
+            "missed": [
+              "models lack recent or private knowledge"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q08",
+            "student_answer": "LLMs do not know new or private information. RAG retrains the model on your documents so it knows them.",
+            "human_score": 0.33,
+            "scored_by": "user",
+            "score": 0.33,
+            "verdict": "partial",
+            "feedback": "Good start! However, remember that RAG doesn't retrain the model; instead, it retrieves relevant information at query time and adds it to the prompt.",
+            "covered": [
+              "models lack recent or private knowledge"
+            ],
+            "missed": [
+              "RAG retrieves relevant text at question time",
+              "the retrieved text is placed in the prompt to ground the answer"
+            ]
+          }
+        ],
+        [
+          {
+            "question_id": "QZ-20000101-000000-Q01",
+            "student_answer": "Overfitting is when the model memorises the training examples, noise and all, so it fails on new data. Underfitting is when the model is so simple that it even does badly on the data it was trained on.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly identified the key characteristics of both overfitting and underfitting.",
+            "covered": [
+              "overfitting means learning the training data too closely, including noise",
+              "an overfitted model performs poorly on new data",
+              "an underfitted model is too simple and performs poorly even on training data"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q01",
+            "student_answer": "Overfitting is when a model is trained for too long and underfitting is when it is not trained enough.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "You mentioned training time, but the key is that overfitting involves learning noise/details and underfitting involves the model being too simple to capture patterns.",
+            "covered": [],
+            "missed": [
+              "overfitting means learning the training data too closely, including noise",
+              "an overfitted model performs poorly on new data",
+              "an underfitted model is too simple and performs poorly even on training data"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q02",
+            "student_answer": "When it is much worse to miss something than to raise a false alarm. If you screen people for cancer, you do not want to tell a sick person they are fine.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Excellent! You correctly identified when recall is prioritized and provided a perfect example.",
+            "covered": [
+              "recall matters more when false negatives (missed cases) are costly",
+              "a fitting example, such as cancer screening"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q02",
+            "student_answer": "When you want the model to be right about the things it marks as positive, like a spam filter.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Actually, the scenario you described refers to precision. Recall is more important when missing a positive case (a false negative) would be dangerous or costly.",
+            "covered": [],
+            "missed": [
+              "recall matters more when false negatives (missed cases) are costly",
+              "a fitting example, such as cancer screening"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q03",
+            "student_answer": "With a small one you need loads of steps and it takes forever. With a big one you jump over the lowest point.",
+            "human_score": 0.67,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great job identifying the speed and overshooting issues! You just missed mentioning that a learning rate that is too large can lead to the training diverging or the loss increasing.",
+            "covered": [
+              "too small makes training slow",
+              "too large overshoots the minimum"
+            ],
+            "missed": [
+              "too large can make the loss grow or training diverge"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q03",
+            "student_answer": "If it is too high the loss bounces around or even explodes, if it is too low learning takes very long.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly identified the impact of both too high and too low learning rates.",
+            "covered": [
+              "too small makes training slow",
+              "too large overshoots the minimum",
+              "too large can make the loss grow or training diverge"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q04",
+            "student_answer": "Lasso throws out useless features because their weights become exactly 0. Ridge only makes the weights smaller, they almost never hit 0.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Perfect! You've correctly identified how both regularization methods handle weights and the resulting effect on feature selection.",
+            "covered": [
+              "L2 shrinks weights but rarely to exactly zero",
+              "L1 can set weights exactly to zero",
+              "L1 therefore performs feature selection"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q04",
+            "student_answer": "L1 uses absolute values and L2 uses squares.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "You described how the penalties are calculated, but the question asked about their effect on the weights. Try to explain how they influence the final weight values!",
+            "covered": [],
+            "missed": [
+              "L2 shrinks weights but rarely to exactly zero",
+              "L1 can set weights exactly to zero",
+              "L1 therefore performs feature selection"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q05",
+            "student_answer": "In bagging the models are built separately from random samples and then averaged. In boosting each new model fixes the mistakes of the ones before it.",
+            "human_score": 0.5,
+            "scored_by": "user",
+            "score": 0.5,
+            "verdict": "partial",
+            "feedback": "You've correctly described how both methods build models. To complete your answer, mention that bagging focuses on reducing variance and boosting focuses on reducing bias.",
+            "covered": [
+              "bagging trains models independently on resampled data",
+              "boosting trains models sequentially, each correcting earlier errors"
+            ],
+            "missed": [
+              "bagging mainly reduces variance",
+              "boosting mainly reduces bias"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q05",
+            "student_answer": "Bagging lowers bias and boosting lowers variance.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Actually, it's the other way around: bagging reduces variance and boosting reduces bias. You also missed mentioning how the models are trained (independently vs sequentially).",
+            "covered": [],
+            "missed": [
+              "bagging trains models independently on resampled data",
+              "boosting trains models sequentially, each correcting earlier errors",
+              "bagging mainly reduces variance",
+              "boosting mainly reduces bias"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q06",
+            "student_answer": "Without them, many layers would be the same as a single linear layer, so it could never solve something like XOR.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great answer! You correctly identified both the collapse of linear layers and the necessity for solving non-linear problems like XOR.",
+            "covered": [
+              "stacked linear layers collapse into one linear function",
+              "non-linear activations let the network represent curved or complex boundaries"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q06",
+            "student_answer": "They make the network train faster and keep the outputs between 0 and 1.",
+            "human_score": 0.0,
+            "scored_by": "user",
+            "score": 0.0,
+            "verdict": "incorrect",
+            "feedback": "Your answer focuses on training speed and output range, but doesn't mention why non-linearity is needed for depth or complex boundaries. Try reviewing the section on how linear layers collapse!",
+            "covered": [],
+            "missed": [
+              "stacked linear layers collapse into one linear function",
+              "non-linear activations let the network represent curved or complex boundaries"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q07",
+            "student_answer": "Because the network was already trained on millions of pictures and knows edges and shapes, so you just train a new output layer.",
+            "human_score": 1.0,
+            "scored_by": "user",
+            "score": 1.0,
+            "verdict": "correct",
+            "feedback": "Great job! You correctly identified both the reuse of general features and the need to train only the output layer.",
+            "covered": [
+              "pretrained layers already contain general features such as edges and textures",
+              "only a small part, such as the final layer, has to be trained on the new data"
+            ],
+            "missed": []
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q08",
+            "student_answer": "It stops the model from making things up by looking up the right documents when you ask and adding them to the question.",
+            "human_score": 0.67,
+            "scored_by": "user",
+            "score": 0.67,
+            "verdict": "partial",
+            "feedback": "Great explanation of how the process works! You just missed mentioning the specific problem RAG solves, such as the model's lack of recent or private data.",
+            "covered": [
+              "RAG retrieves relevant text at question time",
+              "the retrieved text is placed in the prompt to ground the answer"
+            ],
+            "missed": [
+              "models lack recent or private knowledge"
+            ]
+          },
+          {
+            "question_id": "QZ-20000101-000000-Q08",
+            "student_answer": "LLMs do not know new or private information. RAG retrains the model on your documents so it knows them.",
+            "human_score": 0.33,
+            "scored_by": "user",
+            "score": 0.33,
+            "verdict": "partial",
+            "feedback": "You correctly identified the problem! However, remember that RAG retrieves information at runtime rather than retraining the model.",
+            "covered": [
+              "models lack recent or private knowledge"
+            ],
+            "missed": [
+              "RAG retrieves relevant text at question time",
+              "the retrieved text is placed in the prompt to ground the answer"
+            ]
+          }
+        ]
+      ]
+    }
+  }
+}

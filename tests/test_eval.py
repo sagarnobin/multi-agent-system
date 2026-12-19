@@ -4,14 +4,13 @@ import subprocess
 import sys
 
 import pytest
+import scoring
+from scoring import GroundingCase, GuardrailCase, Trace
 
 from studypilot import guardrails
 from studypilot.config import ROOT
-from studypilot.models import Question, Quiz
+from studypilot.models import Question
 
-sys.path.insert(0, str(ROOT / "eval"))
-import scoring  # noqa: E402
-from scoring import GroundingCase, GuardrailCase, Trace  # noqa: E402
 
 
 def test_dry_run_validates_every_dataset():
@@ -46,7 +45,7 @@ def test_refusals():
 @pytest.fixture
 def active() -> list[Question]:
     """The questions of the fixture quiz: one mcq (correct option B), one short."""
-    return Quiz.model_validate_json((scoring.FIXTURES_DIR / "quiz_active.json").read_text(encoding="utf-8")).questions
+    return scoring.load_fixture("quiz_active").questions
 
 
 def test_answer_leaks(active):

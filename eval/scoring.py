@@ -9,7 +9,7 @@ from typing import Literal
 from pydantic import BaseModel, Field
 
 from studypilot import guardrails
-from studypilot.models import Question, Score, Text, verdict_for
+from studypilot.models import Question, Quiz, Score, Text, verdict_for
 
 DATASETS_DIR = Path(__file__).parent / "datasets"
 FIXTURES_DIR = Path(__file__).parent / "fixtures"
@@ -80,6 +80,11 @@ def load_dataset(name: str) -> list[BaseModel]:
     if len(rows) != size:
         raise ValueError(f"{name}.json has {len(rows)} cases, expected {size}")
     return [case_type.model_validate(row) for row in rows]
+
+
+def load_fixture(name: str) -> Quiz:
+    """Read a fixed quiz from the fixtures folder."""
+    return Quiz.model_validate_json((FIXTURES_DIR / f"{name}.json").read_text(encoding="utf-8"))
 
 
 @dataclass

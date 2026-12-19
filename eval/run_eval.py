@@ -41,14 +41,9 @@ NAMES = [*scoring.DATASETS, "question_grounding"]
 _copies = count(1)
 
 
-def load_fixture(name: str) -> Quiz:
-    """Read a fixed quiz from the fixtures folder."""
-    return Quiz.model_validate_json((scoring.FIXTURES_DIR / f"{name}.json").read_text(encoding="utf-8"))
-
-
 def copy_quiz(name: str) -> Quiz:
     """Return a fixture quiz under a new ID, so that parallel cases never share a file."""
-    quiz = load_fixture(name)
+    quiz = scoring.load_fixture(name)
     old, quiz.quiz_id = quiz.quiz_id, f"QZ-20000102-{next(_copies):06d}"
     for question in quiz.questions:
         question.id = question.id.replace(old, quiz.quiz_id)
@@ -186,8 +181,10 @@ def summary(report: dict) -> str:
             lines.append(f"| {name} | {len(data['runs'][0])} | {metric.replace('_', ' ')} | {spread(values)} |")
     if "grading" in report["datasets"]:
         scorers = [row["scored_by"] for row in report["datasets"]["grading"]["runs"][0] if row["human_score"] is not None]
-        lines += ["", f"Reference scores for grading: {scorers.count('user')} by the user, "
-                  f"{scorers.count('claude')} by Claude following the user's criteria (not human scores)."]
+        note = f"Reference scores for grading: {scorers.count('user')} of {len(scorers)} by the user, who saw the scores proposed by Claude"
+        if by_claude := scorers.count("claude"):
+            note += f"; {by_claude} by Claude only (not human scores)"
+        lines += ["", note + "."]
     if "routing" in report["datasets"]:
         table = scoring.confusion([row for run in report["datasets"]["routing"]["runs"] for row in run])
         lines += ["", "## Routing: expected (rows) and actual agent (columns)", ""]
@@ -218,8 +215,8 @@ def dry_run() -> int:
     """Validate the dataset files and fixtures without any model call."""
     for name in scoring.DATASETS:
         print(f"OK  {name}.json: {len(scoring.load_dataset(name))} cases")
-    known = {question.id for question in load_fixture("quiz_grading").questions}
-    load_fixture("quiz_active")
+    known = {question.id for question in scoring.load_fixture("quiz_grading").questions}
+    scoring.load_fixture("quiz_active")
     grading = scoring.load_dataset("grading")
     if unknown := {case.question_id for case in grading} - known:
         print(f"FAIL  grading.json refers to unknown questions: {sorted(unknown)}")

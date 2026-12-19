@@ -137,7 +137,15 @@ python eval/run_eval.py
 This runs the real agents on fixed test cases (VPN). It uses its own data folder, `eval/.data`, not your progress. Results are written to `eval/results/` as a Markdown summary and a JSON file with every case.
 
 - `--only routing` runs one dataset; `--repeat 3` repeats the run and reports mean and range; `--dry-run` only validates the files, offline.
-- The reference grades are in `eval/datasets/grading.json`. `scored_by` says who gave each one. To use your own, change `human_score` and set `scored_by` to `user`.
+- The reference grades are in `eval/datasets/grading.json`. `scored_by` says who gave each one.
+
+### Review the reference grades
+
+```powershell
+python eval/review_grades.py
+```
+
+This shows each test answer with its question, model answer and key points, and asks for your score from 0 to 1 (key points covered ÷ all key points). Enter keeps the current score, `s` skips the case. Every score you enter or keep is marked `scored_by: user` and saved at once, so you can stop with Ctrl+C and continue with `--start N`. It works offline. Afterwards, run `python eval/run_eval.py --only grading --repeat 3` on the VPN.
 
 ## Project layout
 
